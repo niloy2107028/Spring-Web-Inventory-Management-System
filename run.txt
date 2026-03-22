@@ -1,0 +1,42 @@
+Open terminal in project folder:
+E:\3.2\SEPM Lab\SPRINGBOOT_PROJECTS\archive
+
+docker compose up -d --build
+
+What each part means
+Part	Meaning
+docker compose	Use Docker Compose to run multiple containers
+up	            Start the containers
+-d	            Run in detached mode (runs in background)
+--build	        Rebuild the Docker image before starting
+
+for stoping everything
+docker compose down
+
+
+
+Based on application.properties (seen in the previous session):
+
+Local — runs inside Docker on your own machine
+Host: localhost:5432
+Database name: inventory_db
+Engine: PostgreSQL
+Username/Password: postgres / password (defaults, overridable via DB_USERNAME / DB_PASSWORD env vars)
+The docker-compose.yml spins up the PostgreSQL container alongside the Spring Boot app, so everything runs locally.
+
+
+
+
+I just read all the database models
+i understand this part
+now i am curious where is the logic/code for database creation and tables creation?
+is it automataic while insertion? or what
+i want to understand the flow of database
+
+
+fot github 
+git init
+git remote remove origin
+//removing arpitas
+git remote add origin https://github.com/niloy2107028/Spring-Web-Inventory-Management-System.git
+git remote -v
